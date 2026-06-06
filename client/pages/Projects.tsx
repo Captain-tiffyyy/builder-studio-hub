@@ -1,5 +1,6 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import { links } from "@/content/site";
 
 export default function Projects() {
   const projects = [
@@ -88,8 +89,8 @@ export default function Projects() {
             </h1>
             <p className="text-gray-blue text-2xl lg:text-3xl leading-relaxed tracking-tight mb-8">
               Every founder starts with an idea. We help turn bold ideas into
-              launch-ready products — fast. From prototype to polished MVP, we
-              go from concept to launch in 30 days.
+              launch-ready products fast. From prototype to polished MVP, we go
+              from concept to launch in 30 days.
             </p>
           </div>
         </div>
@@ -142,7 +143,7 @@ export default function Projects() {
             that generates revenue and reaches a global audience.
           </p>
           <a
-            href="https://calendly.com/juliacores/welcome-call-studio-cores"
+            href={links.bookCall}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary text-lg px-12 py-6"

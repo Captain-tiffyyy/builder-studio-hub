@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { X } from "lucide-react";
+import { links, navItems } from "@/content/site";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -21,13 +22,6 @@ export default function Navigation() {
       }, 100);
     }
   }, [location]);
-
-  const navItems = [
-    { label: "Services", href: "#services" },
-    { label: "Team", href: "#team" },
-    { label: "Projects", href: "/projects" },
-    { label: "Newsletter", href: "#newsletter" },
-  ];
 
   const handleNavClick = (href: string) => {
     setIsMenuOpen(false);
@@ -103,12 +97,12 @@ export default function Navigation() {
           {/* CTA Button - Desktop */}
           <div className="hidden lg:block">
             <a
-              href="https://calendly.com/juliacores/welcome-call-studio-cores"
+              href={links.bookCall}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary"
             >
-              Book a call with us
+              Book a Call
             </a>
           </div>
 
@@ -156,12 +150,12 @@ export default function Navigation() {
               )}
               <div className="px-4 pt-4">
                 <a
-                  href="https://calendly.com/juliacores/welcome-call-studio-cores"
+                  href={links.bookCall}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary w-full"
                 >
-                  Book a call with us
+                  Book a Call
                 </a>
               </div>
             </div>
